@@ -16,7 +16,7 @@ This repository is written from **public AOSP documentation and generic field ex
 | **Free sample PDF (Korean)** — 화이트보드로 끝내는 Google SDV 입문 | [`sample-android-sdv-korean.pdf`](sample/sample-android-sdv-korean.pdf) |
 | **Glossary** — the words that decide whether a document makes sense | [`glossary.md`](glossary.md) |
 | **Full book (English, $19)** | [leanpub.com/google-sdv-on-a-whiteboard](https://leanpub.com/google-sdv-on-a-whiteboard) · [Gumroad](https://jwscribe1.gumroad.com/l/google-sdv-on-a-whiteboard) |
-| **Architecture toolkit** (multi-VM interview pack + 12 templates) | [jwscribe1.gumroad.com/l/sdv-ivi-architecture-toolkit](https://jwscribe1.gumroad.com/l/sdv-ivi-architecture-toolkit) |
+| **Architecture toolkit** — 153-page field guide, 12 templates, ADR set (Lite $29 / Full $49) | [jwscribe1.gumroad.com/l/sdv-ivi-architecture-toolkit](https://jwscribe1.gumroad.com/l/sdv-ivi-architecture-toolkit) |
 | **Free 10-question cockpit review checklist** | [jwscribe1.gumroad.com/l/sdv-cockpit-review-checklist-free](https://jwscribe1.gumroad.com/l/sdv-cockpit-review-checklist-free) |
 | **Author** | [dev.to/woo_sukjin_5140870bcf8ec](https://dev.to/woo_sukjin_5140870bcf8ec) · pen name **JWScribe** |
 
@@ -48,7 +48,7 @@ AAOS SDV runs the same platform in three shapes. The names are the useful part; 
 
 - **Service bundle = `.apex`.** Install, verify, activate, roll back — all keyed to the package, not to the disk image.
 - **Lifecycle Manager** starts, stops, and restarts bundle instances; the **Orchestrator** decides what is raised when, including on the way into suspend.
-- **VPM** maps the vehicle's power states and vehicle modes onto what may run.
+- **VPM** maps the vehicle's power states and vehicle modes onto what may run — in the reference design, nine power states and six vehicle modes.
 - **Update Manager** walks four phases and sixteen states through A/B slots, with verification after the switch.
 
 ## Safety rendering before Android is up

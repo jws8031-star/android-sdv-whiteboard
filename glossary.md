@@ -92,7 +92,7 @@ Starts, stops, and restarts service bundle instances according to what the syste
 Decides what to raise and when — including on the way into suspend, where a naive shutdown order breaks the thing that is still reading a sensor. `[Field Note]`
 
 **VPM — vehicle power management**
-Maps power states and vehicle modes onto what is allowed to run. The count that matters in a design review is not the enum's size but which states have a defined behaviour for each bundle.
+Maps power states and vehicle modes onto what is allowed to run (the reference design in the book carries nine power states and six vehicle modes). The count that matters in a design review is not the enum's size but which states have a defined behaviour for each bundle.
 
 **Update Manager**
 Walks a package update through its phases and states: download, verify, install to the inactive slot, switch, verify after the switch. `[AOSP]`
