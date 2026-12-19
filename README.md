@@ -53,7 +53,7 @@ AAOS SDV runs the same platform in three shapes. The names are the useful part; 
 
 ## Safety rendering before Android is up
 
-The interval between key-on and the first Android frame is where a cluster is judged. **Display Safety**, the **HAR** (hardware abstraction renderer, Rust with PAL and Impeller), and the **Safety Monitor** answer it: a second renderer that owns the screen before Android does, heartbeat compositing while both are alive, and a monitor that compares what should be on the screen with what is.
+The interval between key-on and the first Android frame is where a cluster is judged. **Display Safety**, the **HAR** (High Availability Renderer, Rust with PAL and Impeller), and the **Safety Monitor** answer it: a second renderer that owns the screen before Android does, heartbeat compositing while both are alive, and a monitor that compares what should be on the screen with what is.
 
 ## Verification that a beginner can actually run
 
@@ -85,7 +85,7 @@ Corrections are welcome through [issues](../../issues). Say which chapter and wh
 
 ## Korean readers — 한국어 안내
 
-한국어판 **『화이트보드로 끝내는 Google SDV 입문』**(B5 166쪽)도 같은 내용을 한국어로 다룹니다. 표지·목차·제1장 샘플은 [`sample-android-sdv-korean.pdf`](sample/sample-android-sdv-korean.pdf)에서 바로 보실 수 있고, 정식 판매는 크몽·유페이퍼 심사를 거쳐 열립니다(2026년 12월 기준).
+한국어판 **『화이트보드로 끝내는 Google SDV 입문』**(B5 165쪽)도 같은 내용을 한국어로 다룹니다. 표지·목차·제1장 샘플은 [`sample-android-sdv-korean.pdf`](sample/sample-android-sdv-korean.pdf)에서 바로 보실 수 있고, 정식판은 [유페이퍼에서 29,000원에 판매 중](https://jws8031.upaper.kr/content/1236185)입니다. 크몽은 심사 중입니다(2026년 12월 기준).
 
 - 용어는 `[AOSP]`(공개 문서 근거)와 `[해설]`(실무 해석)로 구분해 표기합니다. 스펙 문서로 오해하지 않도록 하기 위한 장치입니다.
 - 영문판은 Leanpub·Gumroad에서 $19에 판매 중입니다.
